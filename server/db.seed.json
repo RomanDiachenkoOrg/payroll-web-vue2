@@ -1,0 +1,4921 @@
+{
+  "departments": [
+    {
+      "id": 1,
+      "name": "Engineering",
+      "code": "ENG",
+      "costCenter": "CC-100",
+      "location": "Austin"
+    },
+    {
+      "id": 2,
+      "name": "Finance",
+      "code": "FIN",
+      "costCenter": "CC-200",
+      "location": "New York"
+    },
+    {
+      "id": 3,
+      "name": "Sales",
+      "code": "SAL",
+      "costCenter": "CC-300",
+      "location": "Chicago"
+    },
+    {
+      "id": 4,
+      "name": "Operations",
+      "code": "OPS",
+      "costCenter": "CC-400",
+      "location": "Dallas"
+    },
+    {
+      "id": 5,
+      "name": "HR",
+      "code": "HR",
+      "costCenter": "CC-500",
+      "location": "New York"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "employeeNo": "E1001",
+      "firstName": "Olivia",
+      "lastName": "Bennett",
+      "email": "manager@acme.test",
+      "phone": "+1 555 0101",
+      "departmentId": 1,
+      "position": "Engineering Manager",
+      "payType": "Salaried",
+      "annualSalary": 132000,
+      "hourlyRate": null,
+      "hireDate": "2017-03-13",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "employeeNo": "E1002",
+      "firstName": "Ethan",
+      "lastName": "Brooks",
+      "email": "ethan.brooks@acme.test",
+      "phone": "+1 555 0102",
+      "departmentId": 1,
+      "position": "Senior Software Engineer",
+      "payType": "Salaried",
+      "annualSalary": 118000,
+      "hourlyRate": null,
+      "hireDate": "2018-06-04",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        },
+        {
+          "typeId": 2,
+          "name": "Dental",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "employeeNo": "E1003",
+      "firstName": "Liam",
+      "lastName": "Carter",
+      "email": "employee@acme.test",
+      "phone": "+1 555 0103",
+      "departmentId": 1,
+      "position": "QA Technician",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 32.5,
+      "hireDate": "2021-02-15",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "employeeNo": "E1004",
+      "firstName": "Sophia",
+      "lastName": "Diaz",
+      "email": "sophia.diaz@acme.test",
+      "phone": "+1 555 0104",
+      "departmentId": 1,
+      "position": "Software Engineer",
+      "payType": "Salaried",
+      "annualSalary": 96000,
+      "hourlyRate": null,
+      "hireDate": "2020-09-21",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": []
+    },
+    {
+      "id": 5,
+      "employeeNo": "E1005",
+      "firstName": "Noah",
+      "lastName": "Evans",
+      "email": "noah.evans@acme.test",
+      "phone": "+1 555 0105",
+      "departmentId": 1,
+      "position": "DevOps Engineer",
+      "payType": "Salaried",
+      "annualSalary": 104000,
+      "hourlyRate": null,
+      "hireDate": "2019-11-04",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "employeeNo": "E1006",
+      "firstName": "Ava",
+      "lastName": "Foster",
+      "email": "ava.foster@acme.test",
+      "phone": "+1 555 0106",
+      "departmentId": 1,
+      "position": "Junior Software Engineer",
+      "payType": "Salaried",
+      "annualSalary": 72000,
+      "hourlyRate": null,
+      "hireDate": "2023-07-10",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 4,
+          "name": "Parking",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "employeeNo": "E1007",
+      "firstName": "Mason",
+      "lastName": "Gray",
+      "email": "mason.gray@acme.test",
+      "phone": "+1 555 0107",
+      "departmentId": 1,
+      "position": "Software Engineer",
+      "payType": "Salaried",
+      "annualSalary": 91000,
+      "hourlyRate": null,
+      "hireDate": "2019-01-07",
+      "status": "Inactive",
+      "pensionOptIn": false,
+      "deductions": []
+    },
+    {
+      "id": 8,
+      "employeeNo": "E1008",
+      "firstName": "Isabella",
+      "lastName": "Hayes",
+      "email": "isabella.hayes@acme.test",
+      "phone": "+1 555 0108",
+      "departmentId": 1,
+      "position": "UX Designer",
+      "payType": "Salaried",
+      "annualSalary": 88000,
+      "hourlyRate": null,
+      "hireDate": "2022-04-18",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "employeeNo": "E1009",
+      "firstName": "James",
+      "lastName": "Irwin",
+      "email": "james.irwin@acme.test",
+      "phone": "+1 555 0109",
+      "departmentId": 2,
+      "position": "Finance Manager",
+      "payType": "Salaried",
+      "annualSalary": 115000,
+      "hourlyRate": null,
+      "hireDate": "2016-08-01",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        },
+        {
+          "typeId": 2,
+          "name": "Dental",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "employeeNo": "E1010",
+      "firstName": "Mia",
+      "lastName": "Jensen",
+      "email": "mia.jensen@acme.test",
+      "phone": "+1 555 0110",
+      "departmentId": 2,
+      "position": "Accountant",
+      "payType": "Salaried",
+      "annualSalary": 68000,
+      "hourlyRate": null,
+      "hireDate": "2021-05-03",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": []
+    },
+    {
+      "id": 11,
+      "employeeNo": "E1011",
+      "firstName": "Lucas",
+      "lastName": "Kim",
+      "email": "lucas.kim@acme.test",
+      "phone": "+1 555 0111",
+      "departmentId": 2,
+      "position": "Payroll Specialist",
+      "payType": "Salaried",
+      "annualSalary": 61000,
+      "hourlyRate": null,
+      "hireDate": "2022-10-10",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "employeeNo": "E1012",
+      "firstName": "Charlotte",
+      "lastName": "Lopez",
+      "email": "charlotte.lopez@acme.test",
+      "phone": "+1 555 0112",
+      "departmentId": 2,
+      "position": "Accounts Clerk",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 24,
+      "hireDate": "2024-01-08",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": []
+    },
+    {
+      "id": 13,
+      "employeeNo": "E1013",
+      "firstName": "Benjamin",
+      "lastName": "Moore",
+      "email": "benjamin.moore@acme.test",
+      "phone": "+1 555 0113",
+      "departmentId": 3,
+      "position": "Sales Director",
+      "payType": "Salaried",
+      "annualSalary": 125000,
+      "hourlyRate": null,
+      "hireDate": "2015-04-20",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        },
+        {
+          "typeId": 4,
+          "name": "Parking",
+          "amount": 40
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "employeeNo": "E1014",
+      "firstName": "Amelia",
+      "lastName": "Nguyen",
+      "email": "amelia.nguyen@acme.test",
+      "phone": "+1 555 0114",
+      "departmentId": 3,
+      "position": "Account Executive",
+      "payType": "Salaried",
+      "annualSalary": 70000,
+      "hourlyRate": null,
+      "hireDate": "2020-02-03",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "employeeNo": "E1015",
+      "firstName": "Henry",
+      "lastName": "Owens",
+      "email": "henry.owens@acme.test",
+      "phone": "+1 555 0115",
+      "departmentId": 3,
+      "position": "Account Executive",
+      "payType": "Salaried",
+      "annualSalary": 67000,
+      "hourlyRate": null,
+      "hireDate": "2018-09-17",
+      "status": "Inactive",
+      "pensionOptIn": false,
+      "deductions": []
+    },
+    {
+      "id": 16,
+      "employeeNo": "E1016",
+      "firstName": "Harper",
+      "lastName": "Patel",
+      "email": "harper.patel@acme.test",
+      "phone": "+1 555 0116",
+      "departmentId": 3,
+      "position": "Sales Associate",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 21.75,
+      "hireDate": "2023-03-27",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 3,
+          "name": "Union dues",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "employeeNo": "E1017",
+      "firstName": "Alexander",
+      "lastName": "Quinn",
+      "email": "alexander.quinn@acme.test",
+      "phone": "+1 555 0117",
+      "departmentId": 3,
+      "position": "Sales Associate",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 20,
+      "hireDate": "2024-06-03",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": []
+    },
+    {
+      "id": 18,
+      "employeeNo": "E1018",
+      "firstName": "Evelyn",
+      "lastName": "Reed",
+      "email": "evelyn.reed@acme.test",
+      "phone": "+1 555 0118",
+      "departmentId": 4,
+      "position": "Operations Manager",
+      "payType": "Salaried",
+      "annualSalary": 98000,
+      "hourlyRate": null,
+      "hireDate": "2017-11-06",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "employeeNo": "E1019",
+      "firstName": "Daniel",
+      "lastName": "Scott",
+      "email": "daniel.scott@acme.test",
+      "phone": "+1 555 0119",
+      "departmentId": 4,
+      "position": "Warehouse Lead",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 27,
+      "hireDate": "2019-05-13",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 3,
+          "name": "Union dues",
+          "amount": 15
+        },
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "employeeNo": "E1020",
+      "firstName": "Abigail",
+      "lastName": "Turner",
+      "email": "abigail.turner@acme.test",
+      "phone": "+1 555 0120",
+      "departmentId": 4,
+      "position": "Warehouse Associate",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 19.5,
+      "hireDate": "2022-08-22",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 3,
+          "name": "Union dues",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "employeeNo": "E1021",
+      "firstName": "Michael",
+      "lastName": "Underwood",
+      "email": "michael.underwood@acme.test",
+      "phone": "+1 555 0121",
+      "departmentId": 5,
+      "position": "HR Director",
+      "payType": "Salaried",
+      "annualSalary": 121000,
+      "hourlyRate": null,
+      "hireDate": "2016-02-29",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": [
+        {
+          "typeId": 1,
+          "name": "Health insurance",
+          "amount": 120
+        },
+        {
+          "typeId": 2,
+          "name": "Dental",
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "employeeNo": "E1022",
+      "firstName": "Emily",
+      "lastName": "Vance",
+      "email": "emily.vance@acme.test",
+      "phone": "+1 555 0122",
+      "departmentId": 4,
+      "position": "Logistics Coordinator",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 23,
+      "hireDate": "2021-12-06",
+      "status": "Inactive",
+      "pensionOptIn": false,
+      "deductions": []
+    },
+    {
+      "id": 23,
+      "employeeNo": "E1023",
+      "firstName": "Jack",
+      "lastName": "Walker",
+      "email": "jack.walker@acme.test",
+      "phone": "+1 555 0123",
+      "departmentId": 4,
+      "position": "Forklift Operator",
+      "payType": "Hourly",
+      "annualSalary": null,
+      "hourlyRate": 22.25,
+      "hireDate": "2023-10-16",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 3,
+          "name": "Union dues",
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "employeeNo": "E1024",
+      "firstName": "Ella",
+      "lastName": "Young",
+      "email": "ella.young@acme.test",
+      "phone": "+1 555 0124",
+      "departmentId": 5,
+      "position": "HR Generalist",
+      "payType": "Salaried",
+      "annualSalary": 64000,
+      "hourlyRate": null,
+      "hireDate": "2022-01-24",
+      "status": "Active",
+      "pensionOptIn": true,
+      "deductions": []
+    },
+    {
+      "id": 25,
+      "employeeNo": "E1025",
+      "firstName": "Owen",
+      "lastName": "Zimmerman",
+      "email": "owen.zimmerman@acme.test",
+      "phone": "+1 555 0125",
+      "departmentId": 5,
+      "position": "Recruiter",
+      "payType": "Salaried",
+      "annualSalary": 59000,
+      "hourlyRate": null,
+      "hireDate": "2024-09-09",
+      "status": "Active",
+      "pensionOptIn": false,
+      "deductions": [
+        {
+          "typeId": 4,
+          "name": "Parking",
+          "amount": 40
+        }
+      ]
+    }
+  ],
+  "salaryHistory": [
+    {
+      "id": 1,
+      "employeeId": 1,
+      "effectiveDate": "2017-03-13",
+      "amount": 121500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 2,
+      "employeeId": 1,
+      "effectiveDate": "2025-04-01",
+      "amount": 132000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 3,
+      "employeeId": 2,
+      "effectiveDate": "2018-06-04",
+      "amount": 108500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 4,
+      "employeeId": 2,
+      "effectiveDate": "2025-04-01",
+      "amount": 118000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 5,
+      "employeeId": 3,
+      "effectiveDate": "2021-02-15",
+      "amount": 30,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 6,
+      "employeeId": 3,
+      "effectiveDate": "2025-04-01",
+      "amount": 32.5,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 7,
+      "employeeId": 4,
+      "effectiveDate": "2020-09-21",
+      "amount": 88500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 8,
+      "employeeId": 4,
+      "effectiveDate": "2025-04-01",
+      "amount": 96000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 9,
+      "employeeId": 5,
+      "effectiveDate": "2019-11-04",
+      "amount": 95500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 10,
+      "employeeId": 5,
+      "effectiveDate": "2025-04-01",
+      "amount": 104000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 11,
+      "employeeId": 6,
+      "effectiveDate": "2023-07-10",
+      "amount": 66000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 12,
+      "employeeId": 6,
+      "effectiveDate": "2025-04-01",
+      "amount": 72000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 13,
+      "employeeId": 7,
+      "effectiveDate": "2019-01-07",
+      "amount": 83500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 14,
+      "employeeId": 7,
+      "effectiveDate": "2025-04-01",
+      "amount": 91000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 15,
+      "employeeId": 8,
+      "effectiveDate": "2022-04-18",
+      "amount": 81000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 16,
+      "employeeId": 8,
+      "effectiveDate": "2025-04-01",
+      "amount": 88000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 17,
+      "employeeId": 9,
+      "effectiveDate": "2016-08-01",
+      "amount": 106000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 18,
+      "employeeId": 9,
+      "effectiveDate": "2025-04-01",
+      "amount": 115000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 19,
+      "employeeId": 10,
+      "effectiveDate": "2021-05-03",
+      "amount": 62500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 20,
+      "employeeId": 10,
+      "effectiveDate": "2025-04-01",
+      "amount": 68000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 21,
+      "employeeId": 11,
+      "effectiveDate": "2022-10-10",
+      "amount": 56000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 22,
+      "employeeId": 11,
+      "effectiveDate": "2025-04-01",
+      "amount": 61000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 23,
+      "employeeId": 12,
+      "effectiveDate": "2024-01-08",
+      "amount": 24,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 24,
+      "employeeId": 13,
+      "effectiveDate": "2015-04-20",
+      "amount": 115000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 25,
+      "employeeId": 13,
+      "effectiveDate": "2025-04-01",
+      "amount": 125000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 26,
+      "employeeId": 14,
+      "effectiveDate": "2020-02-03",
+      "amount": 64500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 27,
+      "employeeId": 14,
+      "effectiveDate": "2025-04-01",
+      "amount": 70000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 28,
+      "employeeId": 15,
+      "effectiveDate": "2018-09-17",
+      "amount": 61500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 29,
+      "employeeId": 15,
+      "effectiveDate": "2025-04-01",
+      "amount": 67000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 30,
+      "employeeId": 16,
+      "effectiveDate": "2023-03-27",
+      "amount": 20,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 31,
+      "employeeId": 16,
+      "effectiveDate": "2025-04-01",
+      "amount": 21.75,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 32,
+      "employeeId": 17,
+      "effectiveDate": "2024-06-03",
+      "amount": 20,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 33,
+      "employeeId": 18,
+      "effectiveDate": "2017-11-06",
+      "amount": 90000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 34,
+      "employeeId": 18,
+      "effectiveDate": "2025-04-01",
+      "amount": 98000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 35,
+      "employeeId": 19,
+      "effectiveDate": "2019-05-13",
+      "amount": 24.75,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 36,
+      "employeeId": 19,
+      "effectiveDate": "2025-04-01",
+      "amount": 27,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 37,
+      "employeeId": 20,
+      "effectiveDate": "2022-08-22",
+      "amount": 18,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 38,
+      "employeeId": 20,
+      "effectiveDate": "2025-04-01",
+      "amount": 19.5,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 39,
+      "employeeId": 21,
+      "effectiveDate": "2016-02-29",
+      "amount": 111500,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 40,
+      "employeeId": 21,
+      "effectiveDate": "2025-04-01",
+      "amount": 121000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 41,
+      "employeeId": 22,
+      "effectiveDate": "2021-12-06",
+      "amount": 21.25,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 42,
+      "employeeId": 22,
+      "effectiveDate": "2025-04-01",
+      "amount": 23,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 43,
+      "employeeId": 23,
+      "effectiveDate": "2023-10-16",
+      "amount": 20.5,
+      "payType": "Hourly",
+      "reason": "Hire"
+    },
+    {
+      "id": 44,
+      "employeeId": 23,
+      "effectiveDate": "2025-04-01",
+      "amount": 22.25,
+      "payType": "Hourly",
+      "reason": "Annual review"
+    },
+    {
+      "id": 45,
+      "employeeId": 24,
+      "effectiveDate": "2022-01-24",
+      "amount": 59000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    },
+    {
+      "id": 46,
+      "employeeId": 24,
+      "effectiveDate": "2025-04-01",
+      "amount": 64000,
+      "payType": "Salaried",
+      "reason": "Annual review"
+    },
+    {
+      "id": 47,
+      "employeeId": 25,
+      "effectiveDate": "2024-09-09",
+      "amount": 59000,
+      "payType": "Salaried",
+      "reason": "Hire"
+    }
+  ],
+  "deductionTypes": [
+    {
+      "id": 1,
+      "name": "Health insurance",
+      "defaultAmount": 120,
+      "description": "Employee share of group health plan"
+    },
+    {
+      "id": 2,
+      "name": "Dental",
+      "defaultAmount": 25,
+      "description": "Dental plan"
+    },
+    {
+      "id": 3,
+      "name": "Union dues",
+      "defaultAmount": 15,
+      "description": "Monthly union membership"
+    },
+    {
+      "id": 4,
+      "name": "Parking",
+      "defaultAmount": 40,
+      "description": "Office parking permit"
+    }
+  ],
+  "timesheets": [
+    {
+      "id": 1,
+      "employeeId": 3,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 2,
+      "employeeId": 3,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 3,
+      "employeeId": 3,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 4,
+      "employeeId": 3,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 5,
+      "employeeId": 3,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 6,
+      "employeeId": 3,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 7,
+      "employeeId": 3,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 8,
+      "employeeId": 3,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 4
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "manager@acme.test"
+    },
+    {
+      "id": 9,
+      "employeeId": 3,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 6
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-08T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 10,
+      "employeeId": 3,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Draft",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": null,
+      "reviewedBy": null
+    },
+    {
+      "id": 11,
+      "employeeId": 12,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 12,
+      "employeeId": 12,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 13,
+      "employeeId": 12,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 6
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 14,
+      "employeeId": 12,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 15,
+      "employeeId": 12,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 16,
+      "employeeId": 12,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 17,
+      "employeeId": 12,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 4
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 18,
+      "employeeId": 12,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 19,
+      "employeeId": 12,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Draft",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": null,
+      "reviewedBy": null
+    },
+    {
+      "id": 20,
+      "employeeId": 12,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-15T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 21,
+      "employeeId": 16,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 22,
+      "employeeId": 16,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 6
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 23,
+      "employeeId": 16,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 24,
+      "employeeId": 16,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 25,
+      "employeeId": 16,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 26,
+      "employeeId": 16,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 4
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 27,
+      "employeeId": 16,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 28,
+      "employeeId": 16,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 29,
+      "employeeId": 16,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-08T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 30,
+      "employeeId": 16,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Rejected",
+      "rejectReason": "Friday hours do not match the shift roster",
+      "notes": "",
+      "submittedAt": "2026-11-15T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 31,
+      "employeeId": 17,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 6
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 32,
+      "employeeId": 17,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 33,
+      "employeeId": 17,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 34,
+      "employeeId": 17,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 35,
+      "employeeId": 17,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 4
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 36,
+      "employeeId": 17,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 37,
+      "employeeId": 17,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 38,
+      "employeeId": 17,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 39,
+      "employeeId": 17,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Rejected",
+      "rejectReason": "Friday hours do not match the shift roster",
+      "notes": "",
+      "submittedAt": "2026-11-08T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 40,
+      "employeeId": 17,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 4
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-15T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 41,
+      "employeeId": 19,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 42,
+      "employeeId": 19,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 43,
+      "employeeId": 19,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 44,
+      "employeeId": 19,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 4
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 45,
+      "employeeId": 19,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 46,
+      "employeeId": 19,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 47,
+      "employeeId": 19,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 48,
+      "employeeId": 19,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 49,
+      "employeeId": 19,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 4
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-08T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 50,
+      "employeeId": 19,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 6
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Draft",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": null,
+      "reviewedBy": null
+    },
+    {
+      "id": 51,
+      "employeeId": 20,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 52,
+      "employeeId": 20,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 53,
+      "employeeId": 20,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 54,
+      "employeeId": 20,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 55,
+      "employeeId": 20,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 56,
+      "employeeId": 20,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 57,
+      "employeeId": 20,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 58,
+      "employeeId": 20,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 4
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 59,
+      "employeeId": 20,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 6
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Draft",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": null,
+      "reviewedBy": null
+    },
+    {
+      "id": 60,
+      "employeeId": 20,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 10
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-15T17:00:00Z",
+      "reviewedBy": null
+    },
+    {
+      "id": 61,
+      "employeeId": 22,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 62,
+      "employeeId": 22,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 63,
+      "employeeId": 23,
+      "weekStart": "2026-09-07",
+      "entries": [
+        {
+          "date": "2026-09-07",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-09",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-09-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-12",
+          "hours": 4
+        },
+        {
+          "date": "2026-09-13",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-13T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 64,
+      "employeeId": 23,
+      "weekStart": "2026-09-14",
+      "entries": [
+        {
+          "date": "2026-09-14",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-15",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-17",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-18",
+          "hours": 6
+        },
+        {
+          "date": "2026-09-19",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-20",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-20T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 65,
+      "employeeId": 23,
+      "weekStart": "2026-09-21",
+      "entries": [
+        {
+          "date": "2026-09-21",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-22",
+          "hours": 10
+        },
+        {
+          "date": "2026-09-23",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-24",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-25",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-26",
+          "hours": 0
+        },
+        {
+          "date": "2026-09-27",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-09-27T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 66,
+      "employeeId": 23,
+      "weekStart": "2026-09-28",
+      "entries": [
+        {
+          "date": "2026-09-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-09-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-01",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-03",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-04",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-04T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 67,
+      "employeeId": 23,
+      "weekStart": "2026-10-05",
+      "entries": [
+        {
+          "date": "2026-10-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-06",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-07",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-08",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-10",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-11",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-11T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 68,
+      "employeeId": 23,
+      "weekStart": "2026-10-12",
+      "entries": [
+        {
+          "date": "2026-10-12",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-13",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-14",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-15",
+          "hours": 9
+        },
+        {
+          "date": "2026-10-16",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-17",
+          "hours": 4
+        },
+        {
+          "date": "2026-10-18",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-18T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 69,
+      "employeeId": 23,
+      "weekStart": "2026-10-19",
+      "entries": [
+        {
+          "date": "2026-10-19",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-20",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-21",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-22",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-23",
+          "hours": 6
+        },
+        {
+          "date": "2026-10-24",
+          "hours": 0
+        },
+        {
+          "date": "2026-10-25",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-10-25T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 70,
+      "employeeId": 23,
+      "weekStart": "2026-10-26",
+      "entries": [
+        {
+          "date": "2026-10-26",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-27",
+          "hours": 10
+        },
+        {
+          "date": "2026-10-28",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-29",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-30",
+          "hours": 8
+        },
+        {
+          "date": "2026-10-31",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-01",
+          "hours": 0
+        }
+      ],
+      "status": "Approved",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-01T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 71,
+      "employeeId": 23,
+      "weekStart": "2026-11-02",
+      "entries": [
+        {
+          "date": "2026-11-02",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-03",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-04",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-05",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-06",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-07",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-08",
+          "hours": 0
+        }
+      ],
+      "status": "Rejected",
+      "rejectReason": "Friday hours do not match the shift roster",
+      "notes": "",
+      "submittedAt": "2026-11-08T17:00:00Z",
+      "reviewedBy": "admin@acme.test"
+    },
+    {
+      "id": 72,
+      "employeeId": 23,
+      "weekStart": "2026-11-09",
+      "entries": [
+        {
+          "date": "2026-11-09",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-10",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-11",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-12",
+          "hours": 9
+        },
+        {
+          "date": "2026-11-13",
+          "hours": 8
+        },
+        {
+          "date": "2026-11-14",
+          "hours": 0
+        },
+        {
+          "date": "2026-11-15",
+          "hours": 0
+        }
+      ],
+      "status": "Submitted",
+      "rejectReason": null,
+      "notes": "",
+      "submittedAt": "2026-11-15T17:00:00Z",
+      "reviewedBy": null
+    }
+  ],
+  "payRuns": [
+    {
+      "id": 1,
+      "name": "September 2026",
+      "periodStart": "2026-09-01",
+      "periodEnd": "2026-09-30",
+      "payDate": "2026-09-28",
+      "status": "Paid",
+      "createdBy": "admin@acme.test",
+      "createdAt": "2026-09-21T09:12:00Z",
+      "calculatedAt": "2026-09-22T10:00:00Z",
+      "approvedAt": "2026-09-24T15:30:00Z",
+      "paidAt": "2026-09-28T08:00:00Z",
+      "totalNet": 110710.38
+    },
+    {
+      "id": 2,
+      "name": "October 2026",
+      "periodStart": "2026-10-01",
+      "periodEnd": "2026-10-31",
+      "payDate": "2026-10-28",
+      "status": "Paid",
+      "createdBy": "admin@acme.test",
+      "createdAt": "2026-10-20T09:05:00Z",
+      "calculatedAt": "2026-10-21T11:40:00Z",
+      "approvedAt": "2026-10-23T14:10:00Z",
+      "paidAt": "2026-10-28T08:00:00Z",
+      "totalNet": 109014.72
+    },
+    {
+      "id": 3,
+      "name": "November 2026",
+      "periodStart": "2026-11-01",
+      "periodEnd": "2026-11-30",
+      "payDate": "2026-11-27",
+      "status": "Draft",
+      "createdBy": "admin@acme.test",
+      "createdAt": "2026-11-09T08:45:00Z",
+      "calculatedAt": null,
+      "approvedAt": null,
+      "paidAt": null,
+      "totalNet": 0
+    }
+  ],
+  "payslips": [
+    {
+      "id": 1,
+      "payRunId": 1,
+      "employeeId": 1,
+      "employeeName": "Olivia Bennett",
+      "employeeNo": "E1001",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 11000,
+      "tax": 2200,
+      "social": 550,
+      "pension": 330,
+      "otherDeductions": 120,
+      "net": 7800
+    },
+    {
+      "id": 2,
+      "payRunId": 1,
+      "employeeId": 2,
+      "employeeName": "Ethan Brooks",
+      "employeeNo": "E1002",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 9833.33,
+      "tax": 1908.33,
+      "social": 491.67,
+      "pension": 295,
+      "otherDeductions": 145,
+      "net": 6993.33
+    },
+    {
+      "id": 3,
+      "payRunId": 1,
+      "employeeId": 3,
+      "employeeName": "Liam Carter",
+      "employeeNo": "E1003",
+      "departmentId": 1,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 10,
+      "gross": 5622.5,
+      "tax": 855.63,
+      "social": 281.13,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 4365.74
+    },
+    {
+      "id": 4,
+      "payRunId": 1,
+      "employeeId": 4,
+      "employeeName": "Sophia Diaz",
+      "employeeNo": "E1004",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8000,
+      "tax": 1450,
+      "social": 400,
+      "pension": 240,
+      "otherDeductions": 0,
+      "net": 5910
+    },
+    {
+      "id": 5,
+      "payRunId": 1,
+      "employeeId": 5,
+      "employeeName": "Noah Evans",
+      "employeeNo": "E1005",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8666.67,
+      "tax": 1616.67,
+      "social": 433.33,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 6496.67
+    },
+    {
+      "id": 6,
+      "payRunId": 1,
+      "employeeId": 6,
+      "employeeName": "Ava Foster",
+      "employeeNo": "E1006",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 6000,
+      "tax": 950,
+      "social": 300,
+      "pension": 180,
+      "otherDeductions": 40,
+      "net": 4530
+    },
+    {
+      "id": 7,
+      "payRunId": 1,
+      "employeeId": 8,
+      "employeeName": "Isabella Hayes",
+      "employeeNo": "E1008",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 7333.33,
+      "tax": 1283.33,
+      "social": 366.67,
+      "pension": 220,
+      "otherDeductions": 120,
+      "net": 5343.33
+    },
+    {
+      "id": 8,
+      "payRunId": 1,
+      "employeeId": 9,
+      "employeeName": "James Irwin",
+      "employeeNo": "E1009",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 9583.33,
+      "tax": 1845.83,
+      "social": 479.17,
+      "pension": 287.5,
+      "otherDeductions": 145,
+      "net": 6825.83
+    },
+    {
+      "id": 9,
+      "payRunId": 1,
+      "employeeId": 10,
+      "employeeName": "Mia Jensen",
+      "employeeNo": "E1010",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5666.67,
+      "tax": 866.67,
+      "social": 283.33,
+      "pension": 170,
+      "otherDeductions": 0,
+      "net": 4346.67
+    },
+    {
+      "id": 10,
+      "payRunId": 1,
+      "employeeId": 11,
+      "employeeName": "Lucas Kim",
+      "employeeNo": "E1011",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5083.33,
+      "tax": 720.83,
+      "social": 254.17,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 3988.33
+    },
+    {
+      "id": 11,
+      "payRunId": 1,
+      "employeeId": 12,
+      "employeeName": "Charlotte Lopez",
+      "employeeNo": "E1012",
+      "departmentId": 2,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 14,
+      "gross": 4296,
+      "tax": 524,
+      "social": 214.8,
+      "pension": 0,
+      "otherDeductions": 0,
+      "net": 3557.2
+    },
+    {
+      "id": 12,
+      "payRunId": 1,
+      "employeeId": 13,
+      "employeeName": "Benjamin Moore",
+      "employeeNo": "E1013",
+      "departmentId": 3,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 10416.67,
+      "tax": 2054.17,
+      "social": 520.83,
+      "pension": 312.5,
+      "otherDeductions": 160,
+      "net": 7369.17
+    },
+    {
+      "id": 13,
+      "payRunId": 1,
+      "employeeId": 14,
+      "employeeName": "Amelia Nguyen",
+      "employeeNo": "E1014",
+      "departmentId": 3,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5833.33,
+      "tax": 908.33,
+      "social": 291.67,
+      "pension": 175,
+      "otherDeductions": 120,
+      "net": 4338.33
+    },
+    {
+      "id": 14,
+      "payRunId": 1,
+      "employeeId": 16,
+      "employeeName": "Harper Patel",
+      "employeeNo": "E1016",
+      "departmentId": 3,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 12,
+      "gross": 3828,
+      "tax": 424.2,
+      "social": 191.4,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 3197.4
+    },
+    {
+      "id": 15,
+      "payRunId": 1,
+      "employeeId": 17,
+      "employeeName": "Alexander Quinn",
+      "employeeNo": "E1017",
+      "departmentId": 3,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 6,
+      "gross": 3340,
+      "tax": 351,
+      "social": 167,
+      "pension": 0,
+      "otherDeductions": 0,
+      "net": 2822
+    },
+    {
+      "id": 16,
+      "payRunId": 1,
+      "employeeId": 18,
+      "employeeName": "Evelyn Reed",
+      "employeeNo": "E1018",
+      "departmentId": 4,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8166.67,
+      "tax": 1491.67,
+      "social": 408.33,
+      "pension": 245,
+      "otherDeductions": 120,
+      "net": 5901.67
+    },
+    {
+      "id": 17,
+      "payRunId": 1,
+      "employeeId": 19,
+      "employeeName": "Daniel Scott",
+      "employeeNo": "E1019",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 160,
+      "overtimeHours": 14,
+      "gross": 4887,
+      "tax": 671.75,
+      "social": 244.35,
+      "pension": 146.61,
+      "otherDeductions": 135,
+      "net": 3689.29
+    },
+    {
+      "id": 18,
+      "payRunId": 1,
+      "employeeId": 20,
+      "employeeName": "Abigail Turner",
+      "employeeNo": "E1020",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 10,
+      "gross": 3373.5,
+      "tax": 356.03,
+      "social": 168.68,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 2833.79
+    },
+    {
+      "id": 19,
+      "payRunId": 1,
+      "employeeId": 21,
+      "employeeName": "Michael Underwood",
+      "employeeNo": "E1021",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 10083.33,
+      "tax": 1970.83,
+      "social": 504.17,
+      "pension": 302.5,
+      "otherDeductions": 145,
+      "net": 7160.83
+    },
+    {
+      "id": 20,
+      "payRunId": 1,
+      "employeeId": 22,
+      "employeeName": "Emily Vance",
+      "employeeNo": "E1022",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 80,
+      "overtimeHours": 10,
+      "gross": 2185,
+      "tax": 177.75,
+      "social": 109.25,
+      "pension": 0,
+      "otherDeductions": 0,
+      "net": 1898
+    },
+    {
+      "id": 21,
+      "payRunId": 1,
+      "employeeId": 23,
+      "employeeName": "Jack Walker",
+      "employeeNo": "E1023",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 12,
+      "gross": 3916,
+      "tax": 437.4,
+      "social": 195.8,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 3267.8
+    },
+    {
+      "id": 22,
+      "payRunId": 1,
+      "employeeId": 24,
+      "employeeName": "Ella Young",
+      "employeeNo": "E1024",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5333.33,
+      "tax": 783.33,
+      "social": 266.67,
+      "pension": 160,
+      "otherDeductions": 0,
+      "net": 4123.33
+    },
+    {
+      "id": 23,
+      "payRunId": 1,
+      "employeeId": 25,
+      "employeeName": "Owen Zimmerman",
+      "employeeNo": "E1025",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 4916.67,
+      "tax": 679.17,
+      "social": 245.83,
+      "pension": 0,
+      "otherDeductions": 40,
+      "net": 3951.67
+    },
+    {
+      "id": 24,
+      "payRunId": 2,
+      "employeeId": 1,
+      "employeeName": "Olivia Bennett",
+      "employeeNo": "E1001",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 11000,
+      "tax": 2200,
+      "social": 550,
+      "pension": 330,
+      "otherDeductions": 120,
+      "net": 7800
+    },
+    {
+      "id": 25,
+      "payRunId": 2,
+      "employeeId": 2,
+      "employeeName": "Ethan Brooks",
+      "employeeNo": "E1002",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 9833.33,
+      "tax": 1908.33,
+      "social": 491.67,
+      "pension": 295,
+      "otherDeductions": 145,
+      "net": 6993.33
+    },
+    {
+      "id": 26,
+      "payRunId": 2,
+      "employeeId": 3,
+      "employeeName": "Liam Carter",
+      "employeeNo": "E1003",
+      "departmentId": 1,
+      "payType": "Hourly",
+      "regularHours": 160,
+      "overtimeHours": 14,
+      "gross": 5882.5,
+      "tax": 920.63,
+      "social": 294.13,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 4547.74
+    },
+    {
+      "id": 27,
+      "payRunId": 2,
+      "employeeId": 4,
+      "employeeName": "Sophia Diaz",
+      "employeeNo": "E1004",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8000,
+      "tax": 1450,
+      "social": 400,
+      "pension": 240,
+      "otherDeductions": 0,
+      "net": 5910
+    },
+    {
+      "id": 28,
+      "payRunId": 2,
+      "employeeId": 5,
+      "employeeName": "Noah Evans",
+      "employeeNo": "E1005",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8666.67,
+      "tax": 1616.67,
+      "social": 433.33,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 6496.67
+    },
+    {
+      "id": 29,
+      "payRunId": 2,
+      "employeeId": 6,
+      "employeeName": "Ava Foster",
+      "employeeNo": "E1006",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 6000,
+      "tax": 950,
+      "social": 300,
+      "pension": 180,
+      "otherDeductions": 40,
+      "net": 4530
+    },
+    {
+      "id": 30,
+      "payRunId": 2,
+      "employeeId": 8,
+      "employeeName": "Isabella Hayes",
+      "employeeNo": "E1008",
+      "departmentId": 1,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 7333.33,
+      "tax": 1283.33,
+      "social": 366.67,
+      "pension": 220,
+      "otherDeductions": 120,
+      "net": 5343.33
+    },
+    {
+      "id": 31,
+      "payRunId": 2,
+      "employeeId": 9,
+      "employeeName": "James Irwin",
+      "employeeNo": "E1009",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 9583.33,
+      "tax": 1845.83,
+      "social": 479.17,
+      "pension": 287.5,
+      "otherDeductions": 145,
+      "net": 6825.83
+    },
+    {
+      "id": 32,
+      "payRunId": 2,
+      "employeeId": 10,
+      "employeeName": "Mia Jensen",
+      "employeeNo": "E1010",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5666.67,
+      "tax": 866.67,
+      "social": 283.33,
+      "pension": 170,
+      "otherDeductions": 0,
+      "net": 4346.67
+    },
+    {
+      "id": 33,
+      "payRunId": 2,
+      "employeeId": 11,
+      "employeeName": "Lucas Kim",
+      "employeeNo": "E1011",
+      "departmentId": 2,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5083.33,
+      "tax": 720.83,
+      "social": 254.17,
+      "pension": 0,
+      "otherDeductions": 120,
+      "net": 3988.33
+    },
+    {
+      "id": 34,
+      "payRunId": 2,
+      "employeeId": 12,
+      "employeeName": "Charlotte Lopez",
+      "employeeNo": "E1012",
+      "departmentId": 2,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 10,
+      "gross": 4152,
+      "tax": 488,
+      "social": 207.6,
+      "pension": 0,
+      "otherDeductions": 0,
+      "net": 3456.4
+    },
+    {
+      "id": 35,
+      "payRunId": 2,
+      "employeeId": 13,
+      "employeeName": "Benjamin Moore",
+      "employeeNo": "E1013",
+      "departmentId": 3,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 10416.67,
+      "tax": 2054.17,
+      "social": 520.83,
+      "pension": 312.5,
+      "otherDeductions": 160,
+      "net": 7369.17
+    },
+    {
+      "id": 36,
+      "payRunId": 2,
+      "employeeId": 14,
+      "employeeName": "Amelia Nguyen",
+      "employeeNo": "E1014",
+      "departmentId": 3,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5833.33,
+      "tax": 908.33,
+      "social": 291.67,
+      "pension": 175,
+      "otherDeductions": 120,
+      "net": 4338.33
+    },
+    {
+      "id": 37,
+      "payRunId": 2,
+      "employeeId": 16,
+      "employeeName": "Harper Patel",
+      "employeeNo": "E1016",
+      "departmentId": 3,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 14,
+      "gross": 3893.25,
+      "tax": 433.99,
+      "social": 194.66,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 3249.6
+    },
+    {
+      "id": 38,
+      "payRunId": 2,
+      "employeeId": 17,
+      "employeeName": "Alexander Quinn",
+      "employeeNo": "E1017",
+      "departmentId": 3,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 12,
+      "gross": 3520,
+      "tax": 378,
+      "social": 176,
+      "pension": 0,
+      "otherDeductions": 0,
+      "net": 2966
+    },
+    {
+      "id": 39,
+      "payRunId": 2,
+      "employeeId": 18,
+      "employeeName": "Evelyn Reed",
+      "employeeNo": "E1018",
+      "departmentId": 4,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 8166.67,
+      "tax": 1491.67,
+      "social": 408.33,
+      "pension": 245,
+      "otherDeductions": 120,
+      "net": 5901.67
+    },
+    {
+      "id": 40,
+      "payRunId": 2,
+      "employeeId": 19,
+      "employeeName": "Daniel Scott",
+      "employeeNo": "E1019",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 6,
+      "gross": 4509,
+      "tax": 577.25,
+      "social": 225.45,
+      "pension": 135.27,
+      "otherDeductions": 135,
+      "net": 3436.03
+    },
+    {
+      "id": 41,
+      "payRunId": 2,
+      "employeeId": 20,
+      "employeeName": "Abigail Turner",
+      "employeeNo": "E1020",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 160,
+      "overtimeHours": 14,
+      "gross": 3529.5,
+      "tax": 379.43,
+      "social": 176.48,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 2958.59
+    },
+    {
+      "id": 42,
+      "payRunId": 2,
+      "employeeId": 21,
+      "employeeName": "Michael Underwood",
+      "employeeNo": "E1021",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 10083.33,
+      "tax": 1970.83,
+      "social": 504.17,
+      "pension": 302.5,
+      "otherDeductions": 145,
+      "net": 7160.83
+    },
+    {
+      "id": 43,
+      "payRunId": 2,
+      "employeeId": 23,
+      "employeeName": "Jack Walker",
+      "employeeNo": "E1023",
+      "departmentId": 4,
+      "payType": "Hourly",
+      "regularHours": 158,
+      "overtimeHours": 14,
+      "gross": 3982.75,
+      "tax": 447.41,
+      "social": 199.14,
+      "pension": 0,
+      "otherDeductions": 15,
+      "net": 3321.2
+    },
+    {
+      "id": 44,
+      "payRunId": 2,
+      "employeeId": 24,
+      "employeeName": "Ella Young",
+      "employeeNo": "E1024",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 5333.33,
+      "tax": 783.33,
+      "social": 266.67,
+      "pension": 160,
+      "otherDeductions": 0,
+      "net": 4123.33
+    },
+    {
+      "id": 45,
+      "payRunId": 2,
+      "employeeId": 25,
+      "employeeName": "Owen Zimmerman",
+      "employeeNo": "E1025",
+      "departmentId": 5,
+      "payType": "Salaried",
+      "regularHours": 0,
+      "overtimeHours": 0,
+      "gross": 4916.67,
+      "tax": 679.17,
+      "social": 245.83,
+      "pension": 0,
+      "otherDeductions": 40,
+      "net": 3951.67
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@acme.test",
+      "name": "Michael Underwood",
+      "role": "Admin",
+      "employeeId": 21,
+      "departmentId": 5,
+      "active": true,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": "2026-11-10T08:02:00Z"
+    },
+    {
+      "id": 2,
+      "email": "manager@acme.test",
+      "name": "Olivia Bennett",
+      "role": "Manager",
+      "employeeId": 1,
+      "departmentId": 1,
+      "active": true,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": "2026-11-09T16:44:00Z"
+    },
+    {
+      "id": 3,
+      "email": "employee@acme.test",
+      "name": "Liam Carter",
+      "role": "Employee",
+      "employeeId": 3,
+      "departmentId": 1,
+      "active": true,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": "2026-11-07T17:21:00Z"
+    },
+    {
+      "id": 4,
+      "email": "evelyn.reed@acme.test",
+      "name": "Evelyn Reed",
+      "role": "Manager",
+      "employeeId": 18,
+      "departmentId": 4,
+      "active": true,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": "2026-11-06T09:10:00Z"
+    },
+    {
+      "id": 5,
+      "email": "lucas.kim@acme.test",
+      "name": "Lucas Kim",
+      "role": "Admin",
+      "employeeId": 11,
+      "departmentId": 2,
+      "active": true,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": null
+    },
+    {
+      "id": 6,
+      "email": "mason.gray@acme.test",
+      "name": "Mason Gray",
+      "role": "Employee",
+      "employeeId": 7,
+      "departmentId": 1,
+      "active": false,
+      "passwordHash": "a457ef743c5995f3204968c61a601d7d1d791301876a156c9f0b0ca616abfa66",
+      "lastLoginAt": "2025-12-19T12:00:00Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": 1,
+      "timestamp": "2026-09-21T09:12:00Z",
+      "user": "admin@acme.test",
+      "action": "create",
+      "entity": "payRuns",
+      "entityId": 1,
+      "details": "Created pay run September 2026"
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-09-22T10:00:00Z",
+      "user": "admin@acme.test",
+      "action": "calculate",
+      "entity": "payRuns",
+      "entityId": 1,
+      "details": "Calculated 23 payslips"
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-09-24T15:30:00Z",
+      "user": "admin@acme.test",
+      "action": "approve",
+      "entity": "payRuns",
+      "entityId": 1,
+      "details": "Approved pay run"
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-09-28T08:00:00Z",
+      "user": "admin@acme.test",
+      "action": "paid",
+      "entity": "payRuns",
+      "entityId": 1,
+      "details": "Marked as paid"
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-10-02T11:20:00Z",
+      "user": "manager@acme.test",
+      "action": "approve",
+      "entity": "timesheets",
+      "entityId": 4,
+      "details": "Approved timesheet"
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-10-14T13:05:00Z",
+      "user": "admin@acme.test",
+      "action": "update",
+      "entity": "employees",
+      "entityId": 6,
+      "details": "Updated employee Ava Foster"
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-10-20T09:05:00Z",
+      "user": "admin@acme.test",
+      "action": "create",
+      "entity": "payRuns",
+      "entityId": 2,
+      "details": "Created pay run October 2026"
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-10-21T11:40:00Z",
+      "user": "admin@acme.test",
+      "action": "calculate",
+      "entity": "payRuns",
+      "entityId": 2,
+      "details": "Calculated payslips"
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-10-23T14:10:00Z",
+      "user": "admin@acme.test",
+      "action": "approve",
+      "entity": "payRuns",
+      "entityId": 2,
+      "details": "Approved pay run"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-10-28T08:00:00Z",
+      "user": "admin@acme.test",
+      "action": "paid",
+      "entity": "payRuns",
+      "entityId": 2,
+      "details": "Marked as paid"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-11-03T10:15:00Z",
+      "user": "admin@acme.test",
+      "action": "update",
+      "entity": "settings",
+      "entityId": 1,
+      "details": "Updated tax settings"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-11-07T17:21:00Z",
+      "user": "employee@acme.test",
+      "action": "login",
+      "entity": "auth",
+      "entityId": 3,
+      "details": "Signed in"
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-11-09T08:45:00Z",
+      "user": "admin@acme.test",
+      "action": "create",
+      "entity": "payRuns",
+      "entityId": 3,
+      "details": "Created pay run November 2026"
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-11-09T16:44:00Z",
+      "user": "manager@acme.test",
+      "action": "reject",
+      "entity": "timesheets",
+      "entityId": 0,
+      "details": "Rejected timesheet"
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-11-10T08:02:00Z",
+      "user": "admin@acme.test",
+      "action": "login",
+      "entity": "auth",
+      "entityId": 1,
+      "details": "Signed in"
+    }
+  ],
+  "settings": {
+    "companyName": "Acme Corp",
+    "currency": "USD",
+    "payDay": 28,
+    "taxBrackets": [
+      {
+        "from": 0,
+        "to": 1000,
+        "rate": 0
+      },
+      {
+        "from": 1000,
+        "to": 4000,
+        "rate": 0.15
+      },
+      {
+        "from": 4000,
+        "to": null,
+        "rate": 0.25
+      }
+    ],
+    "socialRate": 0.05,
+    "pensionRate": 0.03,
+    "overtimeThreshold": 40,
+    "overtimeMultiplier": 1.5
+  }
+}
